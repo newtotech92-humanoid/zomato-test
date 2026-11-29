@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-primary-container": "#fff1ef", "on-tertiary-fixed": "#1d1b19", "on-surface": "#1b1b1b", "surface-variant": "#e5e2e1", "outline-variant": "#e5bdb9", "on-secondary-container": "#58674b", "primary-fixed": "#ffdad6", "background": "#fcf9f8", "on-secondary": "#ffffff", "inverse-primary": "#ffb4ab", "outline": "#906f6b", "on-secondary-fixed": "#121f09", "inverse-surface": "#313030", "surface": "#fcf9f8", "surface-bright": "#fcf9f8", "secondary": "#536347", "surface-container-highest": "#e5e2e1", "on-error": "#ffffff", "on-error-container": "#93000a", "secondary-fixed-dim": "#bbccaa", "surface-container": "#f0eded", "on-secondary-fixed-variant": "#3c4b31", "inverse-on-surface": "#f3f0ef", "surface-container-low": "#f6f3f2", "tertiary-container": "#726f6c", "error-container": "#ffdad6", "primary": "#b20112", "secondary-fixed": "#d6e8c5", "tertiary": "#595754", "on-tertiary-container": "#f8f3ef", "error": "#ba1a1a", "primary-container": "#d62828", "primary-fixed-dim": "#ffb4ab", "on-background": "#1b1b1b", "on-tertiary": "#ffffff", "tertiary-fixed": "#e6e2de", "surface-tint": "#bd1119", "secondary-container": "#d4e6c2", "tertiary-fixed-dim": "#cac6c2", "on-primary-fixed-variant": "#93000d", "on-tertiary-fixed-variant": "#484644", "on-primary": "#ffffff", "surface-dim": "#dcd9d9", "on-primary-fixed": "#410002", "on-surface-variant": "#5c403d", "surface-container-lowest": "#ffffff", "surface-container-high": "#eae7e7" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "gutter-tablet": "1.5rem", "gutter": "1rem", "margin": "1rem", "space-md": "1rem", "margin-tablet": "2rem", "space-xl": "2.5rem", "margin-desktop": "3rem", "gutter-desktop": "2rem", "space-xs": "0.25rem", "space-lg": "1.5rem", "space-sm": "0.5rem" }, "fontFamily": { "display-lg-mobile": [ "Newsreader" ], "headline-sm": [ "Newsreader" ], "headline-md": [ "Newsreader" ], "headline-lg": [ "Newsreader" ], "body-md": [ "Plus Jakarta Sans" ], "label-lg": [ "Plus Jakarta Sans" ], "headline-lg-mobile": [ "Newsreader" ], "body-lg": [ "Plus Jakarta Sans" ], "label-md": [ "Plus Jakarta Sans" ], "display-lg": [ "Newsreader" ], "label-sm": [ "Plus Jakarta Sans" ], "body-sm": [ "Plus Jakarta Sans" ] }, "fontSize": { "display-lg-mobile": [ "34px", { "lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "600" } ], "headline-sm": [ "20px", { "lineHeight": "26px", "fontWeight": "600" } ], "headline-md": [ "24px", { "lineHeight": "30px", "fontWeight": "500" } ], "headline-lg": [ "32px", { "lineHeight": "38px", "letterSpacing": "-0.01em", "fontWeight": "500" } ], "body-md": [ "15px", { "lineHeight": "24px", "fontWeight": "400" } ], "label-lg": [ "14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" } ], "headline-lg-mobile": [ "26px", { "lineHeight": "32px", "fontWeight": "500" } ], "body-lg": [ "18px", { "lineHeight": "28px", "fontWeight": "400" } ], "label-md": [ "12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" } ], "display-lg": [ "44px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "600" } ], "label-sm": [ "11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" } ], "body-sm": [ "13px", { "lineHeight": "20px", "fontWeight": "400" } ] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 w-full z-50 bg-surface/95 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-[1200px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-md"><a class="flex items-center gap-space-sm" data-path="home" href="#"><img alt="Platewise Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAONtmJfn-nHetK7aNZoBeQJdaCvlPJP4YasNA5S_Gy0u9h5_qhSQWS94zccuNAJIcPgRnUiZxkcF5TFyzzc3CgEDl719_iWD_YeOVsuW8rymtlo3WyB-UJ9zLSOIpJ9nSg2gM2SmBP4EgnW2C7gY1BpAlLuYXDebqBX0YbHNXR6P3ukZw-25WafI0KfblosIWPK84g8-HN8aJ-fLZ7satL-EdBj9nAmPKNt_0GqMNy"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface font-semibold tracking-tight leading-none">Platewise</span><span class="font-label-sm text-label-sm text-on-surface-variant tracking-wider uppercase leading-none mt-space-xs">Everyday Dining Guide</span></div></a></div><nav class="hidden md:flex items-center gap-space-xs lg:gap-space-sm bg-surface-container-low p-space-xs rounded-full" data-active-classes="bg-surface-container-high text-on-surface font-semibold"><a class="px-space-md py-space-xs rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" data-path="home" href="#">Home</a><a aria-current="page" class="px-space-md py-space-xs rounded-full transition-colors bg-surface-container-high text-on-surface font-semibold" data-path="find-places" href="#">Find Places</a><a class="px-space-md py-space-xs rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" data-path="saved-shortlists" href="#">Saved Shortlists</a><a class="px-space-md py-space-xs rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" data-path="how-it-works" href="#">How It Works</a></nav><div class="flex items-center gap-space-sm sm:gap-space-md"><div class="hidden sm:flex items-center gap-space-xs bg-surface-container-low px-space-md py-space-xs rounded-full"><span class="material-symbols-outlined text-secondary text-base">location_on</span><span class="font-label-md text-label-md text-on-surface font-medium">Bengaluru / Indiranagar</span></div><button aria-label="Search spots" class="w-9 h-9 flex items-center justify-center rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button"><span class="material-symbols-outlined text-xl">search</span></button><div class="flex items-center"><a class="block rounded-full ring-2 ring-surface-variant transition-transform hover:scale-105" data-path="diner-profile" href="#"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmriww1d8S0BTBx-ASkry4CUBa1kELfiQjpSsUpQ3sb-GlvjrQu6e5s6i6PyuRkwS89vVVE4Saf58C0vZYPKieeKzv_HTSD72R_KRCLaCiJFtcuWBAPFS_jISRQ_PoXi2RhVfgEBmZH5Z1ah45nWKd5S0jxKtJwMsNwlPYUW6qOSdAJM7AGHCsXMto04Gq5aVA_rJhIx9kt2z8AC4gG08BgsBvypfqBm4_5vUvJVM"/></a></div></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-140px)]"><div class="flex flex-col w-full">
+<!-- Interactive State Switcher Bar -->
+<aside aria-label="Screen State Preview" class="w-full bg-surface-container-low/80 backdrop-blur-sm sticky top-20 z-40">
+<div class="max-w-[1200px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-sm flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-semibold">Form View State</span>
+</div>
+<div aria-label="Preview states" class="inline-flex p-1 rounded-full bg-surface-container gap-1" role="tablist">
+<button class="px-space-md py-1 rounded-full font-label-md text-label-md transition-all duration-150 bg-surface-container-lowest text-on-surface shadow-sm font-semibold" id="tab-default" onclick="setScreenState('default')" type="button">
+          Default State
+        </button>
+<button class="px-space-md py-1 rounded-full font-label-md text-label-md transition-all duration-150 text-on-surface-variant hover:text-on-surface" id="tab-error" onclick="setScreenState('error')" type="button">
+          Validation Error
+        </button>
+<button class="px-space-md py-1 rounded-full font-label-md text-label-md transition-all duration-150 text-on-surface-variant hover:text-on-surface" id="tab-submitting" onclick="setScreenState('submitting')" type="button">
+          Submitting State
+        </button>
+</div>
+</div>
+</aside>
+<!-- Main Editorial Stage -->
+<section class="w-full py-space-xl">
+<div class="max-w-[1200px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-start">
+<!-- Left Editorial Aside & Context -->
+<div class="lg:col-span-4 flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">Platewise Curation Engine</span>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">What are you in the mood for?</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-space-xs">
+              Choose your preferences and our AI will recommend neighborhood restaurants that genuinely fit—no sponsored junk, no hype.
+            </p>
+</div>
+<!-- Editorial Paper Inset Card -->
+<div class="bg-surface-container-low rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md relative overflow-hidden">
+<div class="flex items-center gap-space-xs text-secondary font-medium font-label-md text-label-md">
+<span class="material-symbols-outlined text-base">auto_awesome</span>
+<span>How our picks work</span>
+</div>
+<p class="font-headline-sm text-headline-sm text-on-surface italic leading-snug">
+              “We weigh kitchen consistency, noise levels, and honest ingredient quality over trendy aesthetics.”
+            </p>
+<div class="flex items-center gap-space-sm pt-space-xs">
+<div class="w-8 h-8 rounded-full bg-secondary/15 flex items-center justify-center text-secondary font-bold font-label-sm text-label-sm">
+                PW
+              </div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Platewise Standards</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Updated daily by local diners</span>
+</div>
+</div>
+<!-- Mini Live Stat Sparkline -->
+<div class="mt-space-sm p-space-md bg-surface-container-lowest rounded-lg flex items-center justify-between gap-space-md">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Neighborhood Density</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold">142 verified spots</span>
+</div>
+<svg aria-hidden="true" class="w-16 h-8 text-secondary overflow-visible" fill="none" viewbox="0 0 64 32">
+<path d="M2 24 C10 24, 14 12, 22 16 C30 20, 36 6, 44 10 C52 14, 58 4, 62 4" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path>
+<circle cx="62" cy="4" fill="currentColor" r="3"></circle>
+</svg>
+</div>
+</div>
+<!-- Quick Tip Pill Box -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-xl shrink-0 mt-0.5">verified_user</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Zero Sponsored Placements</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Our model evaluates kitchen consistency and authentic diner receipts, never paid promotions.</p>
+</div>
+</div>
+</div>
+<!-- Right Main Form Card -->
+<div class="lg:col-span-8">
+<form class="bg-surface-container-lowest rounded-xl p-space-lg md:p-space-xl shadow-md flex flex-col gap-space-lg relative transition-all duration-200" id="preferences-form" onsubmit="handleFormSubmit(event)">
+<!-- Dynamic State Alert Banner: Error -->
+<div class="hidden p-space-md rounded-lg bg-error-container text-on-error-container flex items-start gap-space-sm transition-all" id="alert-error-banner">
+<span class="material-symbols-outlined text-xl shrink-0 text-error">error</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-bold">Please review your preferences</span>
+<p class="font-body-sm text-body-sm mt-0.5" id="error-message-text">Please pick a neighborhood or location to continue tailoring your recommendations.</p>
+</div>
+</div>
+<!-- Dynamic State Banner: Submitting -->
+<div class="hidden p-space-md rounded-lg bg-surface-container-low text-on-surface flex items-center justify-between gap-space-sm transition-all" id="alert-submitting-banner">
+<div class="flex items-center gap-space-sm">
+<svg class="animate-spin h-5 w-5 text-primary" fill="none" viewbox="0 0 24 24">
+<circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+<path class="opacity-75" d="M4 12a8 8 0 018-8v8H4z" fill="currentColor"></path>
+</svg>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold">Consulting local neighborhood notes...</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Filtering noise levels, kitchen reliability &amp; availability</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider font-semibold">Est. 1.2s</span>
+</div>
+<!-- Field 1: Location Dropdown -->
+<div class="flex flex-col gap-space-xs" id="field-location-group">
+<div class="flex items-center justify-between">
+<label class="font-label-lg text-label-lg text-on-surface font-semibold flex items-center gap-1.5" for="location-select">
+<span>1. Neighborhood / City</span>
+<span class="text-primary font-bold">*</span>
+</label>
+<button class="inline-flex items-center gap-1 text-primary hover:text-on-primary-fixed-variant font-label-sm text-label-sm font-semibold transition-colors" onclick="detectLocation()" type="button">
+<span class="material-symbols-outlined text-sm">my_location</span>
+<span>Use current location</span>
+</button>
+</div>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-on-surface-variant text-xl pointer-events-none">location_on</span>
+<select class="w-full appearance-none pl-11 pr-10 py-3 rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none transition-all cursor-pointer" id="location-select" name="location">
+<option selected="" value="indiranagar">Indiranagar, Bengaluru</option>
+<option value="koramangala">Koramangala, Bengaluru</option>
+<option value="bandra">Bandra West, Mumbai</option>
+<option value="connaught">Connaught Place, Delhi</option>
+<option value="current">Current Location (GPS Detected)</option>
+</select>
+<span class="material-symbols-outlined absolute right-3.5 top-1/2 -translate-y-1/2 text-on-surface-variant text-xl pointer-events-none">expand_more</span>
+</div>
+<p class="hidden font-body-sm text-body-sm text-error mt-0.5" id="location-error-desc">Please choose a valid neighborhood from the list.</p>
+</div>
+<!-- Field 2: Budget Segmented Selector -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">2. Target Budget</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Estimated for two eaters</span>
+</div>
+<div aria-label="Budget selector" class="grid grid-cols-1 sm:grid-cols-3 gap-space-xs bg-surface-container-low p-1.5 rounded-xl" role="radiogroup">
+<label class="cursor-pointer relative">
+<input class="peer sr-only" name="budget" type="radio" value="low"/>
+<div class="p-space-md rounded-lg flex flex-col items-center justify-center text-center transition-all bg-transparent peer-checked:bg-surface-container-lowest peer-checked:shadow-sm">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Low</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Under ₹400</span>
+</div>
+</label>
+<label class="cursor-pointer relative">
+<input checked="" class="peer sr-only" name="budget" type="radio" value="medium"/>
+<div class="p-space-md rounded-lg flex flex-col items-center justify-center text-center transition-all bg-transparent peer-checked:bg-surface-container-lowest peer-checked:shadow-sm">
+<span class="font-label-md text-label-md text-on-surface font-semibold flex items-center gap-1">
+<span>Medium</span>
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">₹400 – ₹1,200</span>
+</div>
+</label>
+<label class="cursor-pointer relative">
+<input class="peer sr-only" name="budget" type="radio" value="high"/>
+<div class="p-space-md rounded-lg flex flex-col items-center justify-center text-center transition-all bg-transparent peer-checked:bg-surface-container-lowest peer-checked:shadow-sm">
+<span class="font-label-md text-label-md text-on-surface font-semibold">High</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">₹1,200+ for two</span>
+</div>
+</label>
+</div>
+</div>
+<!-- Field 3: Cuisine Pills -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">3. Cuisine Type</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Optional • Multi-select</span>
+</div>
+<div class="flex flex-wrap gap-2 pt-1" id="cuisine-pills">
+<button class="px-space-md py-1.5 rounded-full font-label-md text-label-md transition-colors bg-on-surface text-surface font-semibold shadow-xs" data-cuisine="any" onclick="toggleCuisine(this)" type="button">
+                  Any Cuisine
+                </button>
+<button class="px-space-md py-1.5 rounded-full font-label-md text-label-md transition-colors bg-surface-container-low text-on-surface hover:bg-surface-container font-medium" data-cuisine="south-indian" onclick="toggleCuisine(this)" type="button">
+                  South Indian
+                </button>
+<button class="px-space-md py-1.5 rounded-full font-label-md text-label-md transition-colors bg-surface-container-low text-on-surface hover:bg-surface-container font-medium" data-cuisine="north-indian" onclick="toggleCuisine(this)" type="button">
+                  North Indian
+                </button>
+<button class="px-space-md py-1.5 rounded-full font-label-md text-label-md transition-colors bg-surface-container-low text-on-surface hover:bg-surface-container font-medium" data-cuisine="italian" onclick="toggleCuisine(this)" type="button">
+                  Italian
+                </button>
+<button class="px-space-md py-1.5 rounded-full font-label-md text-label-md transition-colors bg-surface-container-low text-on-surface hover:bg-surface-container font-medium" data-cuisine="pan-asian" onclick="toggleCuisine(this)" type="button">
+                  Chinese / Pan-Asian
+                </button>
+<button class="px-space-md py-1.5 rounded-full font-label-md text-label-md transition-colors bg-surface-container-low text-on-surface hover:bg-surface-container font-medium" data-cuisine="cafe" onclick="toggleCuisine(this)" type="button">
+                  Café / Bakery
+                </button>
+<button class="px-space-md py-1.5 rounded-full font-label-md text-label-md transition-colors bg-surface-container-low text-on-surface hover:bg-surface-container font-medium" data-cuisine="street-food" onclick="toggleCuisine(this)" type="button">
+                  Street Food
+                </button>
+</div>
+</div>
+<!-- Two-Column Grid: Rating & Number of Results -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md pt-2">
+<!-- Field 4: Minimum Rating -->
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">4. Minimum Rating</span>
+<div aria-label="Minimum rating" class="grid grid-cols-4 gap-1 p-1 bg-surface-container-low rounded-lg" role="radiogroup">
+<label class="cursor-pointer">
+<input class="peer sr-only" name="min_rating" type="radio" value="any"/>
+<div class="py-2 text-center rounded-md font-label-md text-label-md text-on-surface-variant peer-checked:bg-surface-container-lowest peer-checked:text-on-surface peer-checked:font-semibold peer-checked:shadow-xs transition-all">
+                      Any
+                    </div>
+</label>
+<label class="cursor-pointer">
+<input class="peer sr-only" name="min_rating" type="radio" value="3.5"/>
+<div class="py-2 text-center rounded-md font-label-md text-label-md text-on-surface-variant peer-checked:bg-surface-container-lowest peer-checked:text-on-surface peer-checked:font-semibold peer-checked:shadow-xs transition-all">
+                      3.5+
+                    </div>
+</label>
+<label class="cursor-pointer">
+<input checked="" class="peer sr-only" name="min_rating" type="radio" value="4.0"/>
+<div class="py-2 text-center rounded-md font-label-md text-label-md text-on-surface-variant peer-checked:bg-surface-container-lowest peer-checked:text-on-surface peer-checked:font-semibold peer-checked:shadow-xs transition-all flex items-center justify-center gap-0.5">
+<span>4.0+</span>
+<span class="material-symbols-outlined text-xs text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</label>
+<label class="cursor-pointer">
+<input class="peer sr-only" name="min_rating" type="radio" value="4.5"/>
+<div class="py-2 text-center rounded-md font-label-md text-label-md text-on-surface-variant peer-checked:bg-surface-container-lowest peer-checked:text-on-surface peer-checked:font-semibold peer-checked:shadow-xs transition-all">
+                      4.5+
+                    </div>
+</label>
+</div>
+</div>
+<!-- Field 5: Number of Results -->
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">5. Recommendations to Show</span>
+<div aria-label="Recommendation quantity" class="grid grid-cols-4 gap-1 p-1 bg-surface-container-low rounded-lg" role="radiogroup">
+<label class="cursor-pointer">
+<input class="peer sr-only" name="results_count" type="radio" value="3"/>
+<div class="py-2 text-center rounded-md font-label-md text-label-md text-on-surface-variant peer-checked:bg-surface-container-lowest peer-checked:text-on-surface peer-checked:font-semibold peer-checked:shadow-xs transition-all">
+                      3 spots
+                    </div>
+</label>
+<label class="cursor-pointer">
+<input checked="" class="peer sr-only" name="results_count" type="radio" value="5"/>
+<div class="py-2 text-center rounded-md font-label-md text-label-md text-on-surface-variant peer-checked:bg-surface-container-lowest peer-checked:text-on-surface peer-checked:font-semibold peer-checked:shadow-xs transition-all">
+                      5 spots
+                    </div>
+</label>
+<label class="cursor-pointer">
+<input class="peer sr-only" name="results_count" type="radio" value="7"/>
+<div class="py-2 text-center rounded-md font-label-md text-label-md text-on-surface-variant peer-checked:bg-surface-container-lowest peer-checked:text-on-surface peer-checked:font-semibold peer-checked:shadow-xs transition-all">
+                      7 spots
+                    </div>
+</label>
+<label class="cursor-pointer">
+<input class="peer sr-only" name="results_count" type="radio" value="10"/>
+<div class="py-2 text-center rounded-md font-label-md text-label-md text-on-surface-variant peer-checked:bg-surface-container-lowest peer-checked:text-on-surface peer-checked:font-semibold peer-checked:shadow-xs transition-all">
+                      10 spots
+                    </div>
+</label>
+</div>
+</div>
+</div>
+<!-- Field 6: Extra Practical Notes & Tags -->
+<div class="flex flex-col gap-space-xs pt-1">
+<div class="flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">6. Extra Practical Needs</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Tap to apply filters</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-space-sm pt-1">
+<!-- Tag 1: Family-friendly (Default Checked) -->
+<label class="flex items-center gap-space-sm p-3 rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors cursor-pointer select-none">
+<input checked="" class="w-4 h-4 rounded text-primary focus:ring-0 focus:outline-none accent-primary" name="tags" type="checkbox" value="family"/>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-base text-secondary">family_restroom</span>
+<span class="font-label-md text-label-md text-on-surface font-medium">Family-friendly</span>
+</div>
+</label>
+<!-- Tag 2: Quick bite -->
+<label class="flex items-center gap-space-sm p-3 rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors cursor-pointer select-none">
+<input class="w-4 h-4 rounded text-primary focus:ring-0 focus:outline-none accent-primary" name="tags" type="checkbox" value="quick"/>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-base text-secondary">timer</span>
+<span class="font-label-md text-label-md text-on-surface font-medium">Quick bite (&lt;30m)</span>
+</div>
+</label>
+<!-- Tag 3: Outdoor seating (Default Checked) -->
+<label class="flex items-center gap-space-sm p-3 rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors cursor-pointer select-none">
+<input checked="" class="w-4 h-4 rounded text-primary focus:ring-0 focus:outline-none accent-primary" name="tags" type="checkbox" value="outdoor"/>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-base text-secondary">deck</span>
+<span class="font-label-md text-label-md text-on-surface font-medium">Outdoor seating</span>
+</div>
+</label>
+<!-- Tag 4: Vegetarian friendly -->
+<label class="flex items-center gap-space-sm p-3 rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors cursor-pointer select-none">
+<input class="w-4 h-4 rounded text-primary focus:ring-0 focus:outline-none accent-primary" name="tags" type="checkbox" value="veg"/>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-base text-secondary">eco</span>
+<span class="font-label-md text-label-md text-on-surface font-medium">Vegetarian friendly</span>
+</div>
+</label>
+<!-- Tag 5: Quiet / good for conversation -->
+<label class="flex items-center gap-space-sm p-3 rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors cursor-pointer select-none">
+<input class="w-4 h-4 rounded text-primary focus:ring-0 focus:outline-none accent-primary" name="tags" type="checkbox" value="quiet"/>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-base text-secondary">volume_off</span>
+<span class="font-label-md text-label-md text-on-surface font-medium">Quiet / Conversation</span>
+</div>
+</label>
+<!-- Tag 6: Parking available -->
+<label class="flex items-center gap-space-sm p-3 rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors cursor-pointer select-none">
+<input class="w-4 h-4 rounded text-primary focus:ring-0 focus:outline-none accent-primary" name="tags" type="checkbox" value="parking"/>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-base text-secondary">local_parking</span>
+<span class="font-label-md text-label-md text-on-surface font-medium">Easy parking</span>
+</div>
+</label>
+</div>
+</div>
+<!-- Field 7: Form Submission Action -->
+<div class="pt-space-md flex flex-col sm:flex-row items-center justify-between gap-space-md border-none">
+<div class="flex items-center gap-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-sm text-secondary">check_circle</span>
+<span>Includes real-time opening hours</span>
+</div>
+<button class="w-full sm:w-auto px-8 py-3.5 rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg font-bold shadow-sm transition-all duration-150 flex items-center justify-center gap-2 active:scale-95" id="submit-button" type="submit">
+<span id="button-label">Get recommendations</span>
+<span class="material-symbols-outlined text-lg" id="button-icon">arrow_forward</span>
+</button>
+</div>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- Contextual Editorial Footer Note -->
+<section class="w-full py-space-lg bg-surface-container-low/50">
+<div class="max-w-[1200px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop">
+<div class="flex flex-col md:flex-row items-center justify-between gap-space-md text-center md:text-left">
+<div class="flex items-center gap-space-sm">
+<div class="w-2.5 h-2.5 rounded-full bg-secondary"></div>
+<span class="font-label-md text-label-md text-on-surface font-semibold">Platewise Diner Promise</span>
+<span class="hidden md:inline text-on-surface-variant font-body-sm text-body-sm">— Fresh listings refreshed each morning across Bengaluru, Mumbai &amp; Delhi</span>
+</div>
+<div class="flex items-center gap-space-md">
+<a class="font-label-sm text-label-sm text-primary hover:underline" href="#">Suggest a neighborhood spot</a>
+<span class="text-on-surface-variant">•</span>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface" href="#">Community Guidelines</a>
+</div>
+</div>
+</div>
+</section>
+</div>
+<script>
+  // State switcher script for Default, Validation Error, and Submitting states
+  function setScreenState(state) {
+    const defaultTab = document.getElementById('tab-default');
+    const errorTab = document.getElementById('tab-error');
+    const submittingTab = document.getElementById('tab-submitting');
+
+    const alertError = document.getElementById('alert-error-banner');
+    const alertSubmitting = document.getElementById('alert-submitting-banner');
+    const locationSelect = document.getElementById('location-select');
+    const locationErrorDesc = document.getElementById('location-error-desc');
+    const submitBtn = document.getElementById('submit-button');
+    const btnLabel = document.getElementById('button-label');
+    const btnIcon = document.getElementById('button-icon');
+
+    // Reset tabs
+    [defaultTab, errorTab, submittingTab].forEach(tab => {
+      tab.classList.remove('bg-surface-container-lowest', 'text-on-surface', 'shadow-sm', 'font-semibold');
+      tab.classList.add('text-on-surface-variant');
+    });
+
+    // Reset UI
+    alertError.classList.add('hidden');
+    alertSubmitting.classList.add('hidden');
+    locationSelect.classList.remove('bg-error-container', 'text-on-error-container');
+    locationErrorDesc.classList.add('hidden');
+    submitBtn.removeAttribute('disabled');
+    submitBtn.classList.remove('opacity-60', 'cursor-not-allowed');
+    btnLabel.innerText = "Get recommendations";
+    btnIcon.innerText = "arrow_forward";
+
+    if (state === 'default') {
+      defaultTab.classList.add('bg-surface-container-lowest', 'text-on-surface', 'shadow-sm', 'font-semibold');
+      locationSelect.value = "indiranagar";
+    } else if (state === 'error') {
+      errorTab.classList.add('bg-surface-container-lowest', 'text-on-surface', 'shadow-sm', 'font-semibold');
+      alertError.classList.remove('hidden');
+      locationSelect.classList.add('bg-error-container', 'text-on-error-container');
+      locationErrorDesc.classList.remove('hidden');
+      locationSelect.value = "";
+    } else if (state === 'submitting') {
+      submittingTab.classList.add('bg-surface-container-lowest', 'text-on-surface', 'shadow-sm', 'font-semibold');
+      alertSubmitting.classList.remove('hidden');
+      submitBtn.setAttribute('disabled', 'true');
+      submitBtn.classList.add('opacity-60', 'cursor-not-allowed');
+      btnLabel.innerText = "Finding recommendations...";
+      btnIcon.innerText = "hourglass_top";
+    }
+  }
+
+  // Toggle Cuisine Pills Logic
+  function toggleCuisine(button) {
+    const cuisine = button.getAttribute('data-cuisine');
+    const allButtons = document.querySelectorAll('#cuisine-pills button');
+
+    if (cuisine === 'any') {
+      allButtons.forEach(btn => {
+        btn.classList.remove('bg-on-surface', 'text-surface', 'font-semibold');
+        btn.classList.add('bg-surface-container-low', 'text-on-surface', 'font-medium');
+      });
+      button.classList.add('bg-on-surface', 'text-surface', 'font-semibold');
+      button.classList.remove('bg-surface-container-low', 'text-on-surface', 'font-medium');
+    } else {
+      const anyBtn = document.querySelector('#cuisine-pills button[data-cuisine="any"]');
+      anyBtn.classList.remove('bg-on-surface', 'text-surface', 'font-semibold');
+      anyBtn.classList.add('bg-surface-container-low', 'text-on-surface', 'font-medium');
+
+      const isActive = button.classList.contains('bg-on-surface');
+      if (isActive) {
+        button.classList.remove('bg-on-surface', 'text-surface', 'font-semibold');
+        button.classList.add('bg-surface-container-low', 'text-on-surface', 'font-medium');
+
+        // If no pills are active, re-activate "Any"
+        const anyActive = Array.from(allButtons).some(b => b.classList.contains('bg-on-surface'));
+        if (!anyActive) {
+          anyBtn.classList.add('bg-on-surface', 'text-surface', 'font-semibold');
+          anyBtn.classList.remove('bg-surface-container-low', 'text-on-surface', 'font-medium');
+        }
+      } else {
+        button.classList.add('bg-on-surface', 'text-surface', 'font-semibold');
+        button.classList.remove('bg-surface-container-low', 'text-on-surface', 'font-medium');
+      }
+    }
+  }
+
+  // Handle Location detection click
+  function detectLocation() {
+    const select = document.getElementById('location-select');
+    select.value = "current";
+    const event = new Event('change');
+    select.dispatchEvent(event);
+  }
+
+  // Handle Form Submission
+  function handleFormSubmit(e) {
+    e.preventDefault();
+    const select = document.getElementById('location-select');
+    if (!select.value) {
+      setScreenState('error');
+      return;
+    }
+    setScreenState('submitting');
+    setTimeout(() => {
+      setScreenState('default');
+    }, 2400);
+  }
+</script></main><footer class="w-full bg-surface-container-low mt-space-xl"><div class="max-w-[1200px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl flex flex-col md:flex-row items-center justify-between gap-space-md"><div class="flex items-center gap-space-sm"><span class="font-headline-sm text-headline-sm text-on-surface">Platewise</span><span class="font-body-sm text-body-sm text-on-surface-variant">— Timeless neighborhood curation &amp; honest eats</span></div><div class="flex items-center gap-space-lg"><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-colors uppercase" data-path="how-it-works" href="#">Standards</a><a class="font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-colors uppercase" data-path="find-places" href="#">Directory</a><span class="font-body-sm text-body-sm text-on-surface-variant">© 2024 Platewise Guide</span></div></div></footer></body></html>
