@@ -54,7 +54,8 @@ Order of rollout: **backend first**, then frontend (so `VITE_API_URL` is known a
 1. GitHub (or GitLab/Bitbucket) repo with this project pushed.
 2. Accounts: [Railway](https://railway.app), [Vercel](https://vercel.com), [Groq](https://console.groq.com/keys).
 3. Groq key ready as `LLM_API_KEY` (or `GROQ_API_KEY`).
-4. Local sanity check before deploy:
+4. Hugging Face token ready as `HF_TOKEN` (for Railway catalog download; parquet is not in git).
+5. Local sanity check before deploy:
    - `python -m src.app` + `cd frontend && npm run dev` works
    - `GET /health` returns `ok` and non-zero `catalog_rows`
    - Recommend flow returns results for a known Bangalore query
@@ -158,25 +159,48 @@ Watch build logs for dependency install failures (`pyarrow`, `datasets`).
 
 ### 5.3 Environment variables (Railway)
 
-Set in **Variables** (not in git):
+Set these in the service **Variables** tab (never commit real values to git).
+They mirror `.env.example` plus Railway / Hugging Face needs for a cold deploy
+(parquet is gitignored, so the first boot downloads the catalog).
 
-| Variable | Required | Example / notes |
-| --- | --- | --- |
-| `LLM_API_KEY` | Yes | Groq secret |
-| `LLM_MODEL` | No | Default `openai/gpt-oss-20b` |
-| `LLM_TEMPERATURE` | No | `0.3` |
-| `LLM_TIMEOUT_SECONDS` | No | `45` |
-| `CANDIDATE_LIMIT` | No | `20` |
-| `DEFAULT_TOP_K` | No | `5` |
-| `DATA_CACHE_PATH` | No | `data/restaurants.parquet` |
-| `CORS_ORIGINS` | Yes (after UI exists) | Start with `*` only for a quick smoke test, then lock to Vercel URL |
-| `PORT` | Auto | Railway injects this — do not hardcode |
+#### Required (set these before the first successful recommend call)
 
-After the first successful Vercel deploy, set `CORS_ORIGINS` to the exact production URL(s), e.g.:
+| Variable | Example / notes |
+| --- | --- |
+| `LLM_API_KEY` | Groq API key from https://console.groq.com/keys. **Required** for LLM ranking. |
+| `GROQ_API_KEY` | Optional alias — the app accepts either `LLM_API_KEY` or `GROQ_API_KEY` (same key). Set one of them. |
+| `CORS_ORIGINS` | Comma-separated browser origins allowed to call the API. Default in code is only `http://localhost:5173`, which **will block** the Vercel UI. |
+| `HF_TOKEN` | Hugging Face access token (https://huggingface.co/settings/tokens, read access). Strongly recommended on Railway so the first-boot catalog download is not rate-limited / rejected from cloud IPs. Without a usable cache, `/health` fails at startup. |
 
-```text
-https://platewise.vercel.app,https://platewise-git-main-yourteam.vercel.app
+`PORT` is injected by Railway when a public domain exists — **do not set it manually**.
+
+Minimum starter values (API-only smoke test before Vercel exists):
+
+```bash
+LLM_API_KEY=gsk_your_groq_key_here
+CORS_ORIGINS=*
+HF_TOKEN=hf_your_huggingface_token_here
 ```
+
+After the first successful Vercel deploy, replace `CORS_ORIGINS=*` with exact URL(s), e.g.:
+
+```bash
+CORS_ORIGINS=https://platewise.vercel.app,https://platewise-git-main-yourteam.vercel.app
+```
+
+#### Optional (safe defaults already exist in code)
+
+| Variable | Default | Notes |
+| --- | --- | --- |
+| `LLM_MODEL` | `openai/gpt-oss-20b` | Groq model id |
+| `LLM_TEMPERATURE` | `0.3` | Sampling temperature |
+| `LLM_TIMEOUT_SECONDS` | `45` | Groq request timeout |
+| `CANDIDATE_LIMIT` | `20` | Max restaurants passed to the LLM |
+| `DEFAULT_TOP_K` | `5` | Default recommendations returned |
+| `DATA_CACHE_PATH` | `data/restaurants.parquet` | On-disk catalog cache path |
+| `RAILPACK_PYTHON_VERSION` | Railpack default | Pin Python if builds drift (e.g. `3.12`) |
+
+`HOST` is only used by `python -m src.app` locally; the Procfile already binds `0.0.0.0` and does not need `HOST` on Railway.
 
 ### 5.4 Public networking
 
@@ -197,7 +221,8 @@ Expect `status: ok` and a JSON recommendation payload (or a clean empty-match / 
 
 - Trial / usage credits apply; monitor the project usage dashboard.
 - Cold starts and sleep behavior depend on the current free plan — first request after idle can be slow.
-- Hugging Face download on first boot needs outbound network and enough memory/disk for the catalog.
+- Hugging Face download on first boot needs outbound network, enough memory/disk for the catalog, and usually an `HF_TOKEN` from cloud IPs.
+- Set `CORS_ORIGINS` on Railway before pointing the Vercel UI at the API; the code default (`http://localhost:5173`) is not enough for production.
 
 ---
 
@@ -272,7 +297,8 @@ git push → Railway rebuilds API
 | Backend Python / data / env | Railway |
 | Frontend UI / `VITE_API_URL` | Vercel |
 | CORS allowlist | Railway env + restart |
-| Groq key rotation | Railway `LLM_API_KEY` only |
+| Groq key rotation | Railway `LLM_API_KEY` (or `GROQ_API_KEY`) only |
+| HF catalog download failures | Railway `HF_TOKEN` |
 
 Keep secrets only in Railway / Vercel dashboards. Rotate Groq keys if leaked.
 
@@ -283,8 +309,9 @@ Keep secrets only in Railway / Vercel dashboards. Rotate Groq keys if leaked.
 | Symptom | Likely cause | Fix |
 | --- | --- | --- |
 | API 502 / crash on boot | Catalog missing / HF download failed | Check logs; run `python -m src.ingestion`; confirm disk and network |
-| `Missing Groq API key` | Env not set on Railway | Set `LLM_API_KEY` |
-| Browser CORS error | Origin not allowed | Set `CORS_ORIGINS` to exact Vercel URL |
+| `Missing Groq API key` | Env not set on Railway | Set `LLM_API_KEY` or `GROQ_API_KEY` |
+| Browser CORS error | Origin not allowed | Set `CORS_ORIGINS` to exact Vercel URL (not the localhost default) |
+| Catalog / startup crash on Railway | HF download blocked or rate-limited | Set `HF_TOKEN`; check logs; optionally run release `python -m src.ingestion` |
 | UI calls `*.vercel.app/recommend` | `VITE_API_URL` missing at build | Set env and **redeploy** frontend |
 | `/find` 404 on refresh | Missing SPA rewrite | Add `vercel.json` rewrites |
 | Slow first request | Free-tier cold start | Wait / retry; keep service warm only if plan allows |
@@ -295,7 +322,7 @@ Keep secrets only in Railway / Vercel dashboards. Rotate Groq keys if leaked.
 ## 10. Deployment order (summary)
 
 1. Implement API base URL, CORS, and Railway-friendly start command; push.
-2. Deploy **Railway** → set secrets → generate domain → verify `/health` and `/recommend`.
+2. Deploy **Railway** → set `LLM_API_KEY`, `CORS_ORIGINS`, and `HF_TOKEN` → generate domain → verify `/health` and `/recommend`.
 3. Deploy **Vercel** with Root Directory `frontend` and `VITE_API_URL` = Railway URL.
 4. Restrict `CORS_ORIGINS` to the Vercel domain(s).
 5. Run the verification checklist; fix using the troubleshooting table.

@@ -4,8 +4,6 @@ import { fetchCuisines, fetchLocations } from '../api/client'
 import { useRecommendation } from '../context/RecommendationContext'
 import { titleCase } from '../lib/format'
 import type { Budget, Preferences } from '../types'
-
-const DEFAULT_LOCALITY = 'Indiranagar'
 const FEATURED_CUISINES = [
   'south indian',
   'north indian',
@@ -51,12 +49,7 @@ export function FindPage() {
       setLocations(localities)
       setCuisines(cuis.map((c) => c.toLowerCase()))
 
-      setLocation((current) => {
-        if (current) return current
-        return localities.includes(DEFAULT_LOCALITY)
-          ? DEFAULT_LOCALITY
-          : localities[0] || ''
-      })
+      setLocation((current) => current)
     })()
     return () => {
       cancelled = true
